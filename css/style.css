@@ -1,0 +1,684 @@
+@charset "utf-8";
+
+
+/*全端末（PC・タブレット・スマホ）共通設定
+------------------------------------------------------------------------------------------------------------------------------------------------------*/
+/*全体の設定
+---------------------------------------------------------------------------*/
+body {
+	margin: 0px;
+	padding: 0px;
+	color: #90805a;	/*全体の文字色*/
+	font-family:"ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, Osaka, "ＭＳ Ｐゴシック", "MS PGothic", sans-serif;	/*フォント種類*/
+	font-size: 14px;	/*文字サイズ*/
+	line-height: 2;		/*行間*/
+	-webkit-text-size-adjust: none;
+	background-color: rgba(218, 196, 151, 0.874);
+}
+h1,h2,h3,h4,h5,p,ul,ol,li,dl,dt,dd,form,figure,form {margin: 0px;padding: 0px;font-size: 100%;}
+ul {list-style-type: none;}
+ol {padding-left: 40px;padding-bottom: 15px;}
+img {border: none;max-width: 100%;height: auto;vertical-align: middle;}
+table {border-collapse:collapse;font-size: 100%;border-spacing: 0;}
+iframe {width: 100%;}
+section,#footermenu,footer{margin-top: -50px;}
+#copyright{text-align: center;}
+#icon{text-align:  center;
+}
+
+/*リンク（全般）設定
+---------------------------------------------------------------------------*/
+a {
+	color: #90805a;	/*リンクテキストの色*/
+	transition: 0.5s;	/*マウスオン時の移り変わるまでの時間設定。0.5秒。*/
+}
+a:hover {
+	color: #5a5038;			/*マウスオン時の文字色*/
+	text-decoration: none;	/*マウスオン時に下線を消す設定。残したいならこの１行削除。*/
+}
+
+/*コンテナー（HPを囲むブロック）
+---------------------------------------------------------------------------*/
+#container {
+	max-width: 1300px;	/*サイトの最大幅*/
+	margin: 0 auto;
+	padding: 0 3%;	/*上下、左右へのボックス内の余白。*/
+}
+
+/*ヘッダー（ロゴが入った最上段のブロック）
+---------------------------------------------------------------------------*/
+/*ヘッダーブロック*/
+header {
+	height: 200px;	/*ヘッダーブロックの高さ*/
+}
+/*ロゴ画像*/
+header .fa-solidfa-utensils img {
+	float: left;	/*左に回り込み*/
+	width: 350px;	/*画像の幅*/
+	margin-top: 90px;	/*上に空けるスペース。上下の配置バランスをここで調整して下さい。*/
+}
+
+#icon11{
+	display: inline-block;
+	vertical-align: middle;
+	margin-top: -100px;
+	
+}
+
+#icon11 p{
+	display: inline-block;
+	width: 400px;
+	margin-left: 15px;
+	font-size: 50px;
+	font-family:'Courier New', Courier, monospace
+}
+
+
+/*上部のメインメニュー
+---------------------------------------------------------------------------*/
+/*メニューブロック全体の設定*/
+#menubar {
+	float: right;/*右に回り込み*/	
+}
+/*メニュー１個あたりの設定*/
+
+#menubar {
+	position: fixed;	/*ウィンドウに対して固定表示*/			/*上から0pxの場所に配置*/
+	left: 0px;			/*左から0pxの場所に配置*/
+	z-index: 20;
+	width: 100%;
+}
+/*メニューブロック内にあるanimatemeブロック*/
+#menubar {
+	width: 100%;
+	height: 70px;	/*高さ*/
+	background-color: #533f32;	/*背景色（古いブラウザ用）*/
+}
+/*メニューブロック内にあるロゴ画像*/
+#menubar h1 img {
+	height: 70px;	/*ロゴ画像の高さ。下の「#menubar ul li」の「line-height」の数字と合わせる。*/
+	float: left;	/*左に回り込み*/
+	padding: 0 50px;	/*上下、左右への余白*/
+}
+/*メニュー１個あたりの設定*/
+#menubar ul li {
+	float: left;	/*左に回り込み*/
+	line-height: 70px;	/*行間。上の「#menubar h1 img」の「height」の数字と合わせる。*/
+	margin-left: 170px;
+}
+#menubar ul li a {
+	text-decoration: none;
+	color: #FFF;	/*文字色*/
+	padding-bottom: 5px;	/*マウスオン時の下線との間にとるスペース*/
+}
+/*メニューのマウスオン時*/
+#menubar ul li a:hover {
+	border-bottom: 3px solid #fff;	/*下線の幅、線種、色*/
+}
+/*スマホ用メニューを表示させない*/
+#menubar-s {display: none;}
+/*３本バーアイコンを表示させない*/
+#menubar_hdr {display: none;}
+
+/*メインコンテンツ
+---------------------------------------------------------------------------*/
+/*h2タグの設定*/
+#main h2 {
+	clear: both;
+	margin-bottom: 20px;
+	background: #FFF no-repeat left center;	/**/
+	box-shadow: 0px 2px 5px rgba(0,0,0,0.2);	/*影の設定。それぞれ右へ、下へ、ぼかし幅、色の設定。*/
+	padding: 20px 20px;	/*左から、上、右、下、左側への余白*/
+	border-radius: 10px;	/*角丸のサイズ*/
+	color: #90805a;	/*文字色*/
+	font-size: 30px;
+}
+
+/*h3タグの設定*/
+#main h3 {
+	clear: both;
+	margin-bottom: 20px;
+	background: #a08e64;	/*背景色（古いブラウザだとここの色のみが出ます）*/
+	background: linear-gradient(#a08e64, #90805a);	/*背景グラデーション*/
+	box-shadow: 0px 2px 5px rgba(0,0,0,0.2);	/*影の設定。それぞれ右へ、下へ、ぼかし幅、色の設定。*/
+	padding: 10px 10px 10px 20px;	/*左から、上、右、下、左側への余白*/
+	border-radius: 10px;	/*角丸のサイズ*/
+	color: #FFF;	/*文字色*/
+}
+/*段落タグ*/
+#main p {
+	padding: 0 20px 20px;		/*上、左右、下への余白*/
+}
+/*段落タグが続いた場合の設定*/
+#main p + p {
+	margin-top: -5px;	/*続いた段落タグを少し上に詰める設定*/
+}
+/*sectionが続いた場合の設定*/
+#main section + section {
+	margin-top: 50px;
+}
+
+form textarea{
+	width: 100%;
+	height: 100px;
+}
+
+input[name="item"]{
+	width: 70%;
+	height: 30px;
+}
+
+/*menu.html内のメニューブロック
+---------------------------------------------------------------------------*/
+/*clearfix（変更不要）*/
+#main .list:after {content: "";display: block;clear: both;}
+/*各ボックスの設定*/
+#main .list {
+	position: relative;
+	height: 370px;	/*ボックスの高さ*/
+	width: 28%;	/*ボックスの幅*/
+	border-radius: 10px;	/*角丸のサイズ*/
+	box-shadow: 0px 2px 5px rgba(0,0,0,0.2);	/*影の設定。それぞれ右へ、下へ、ぼかし幅、色の設定。*/
+	background: #FFF;	/*背景色（古いブラウザだとここの色のみが出ます）*/
+	background: linear-gradient(#FFF, #e6e6e6);			/*グラデーション*/
+	padding: 1.5%;	/*ボックス内の余白*/
+	float: left;
+	margin: 0px 1% 20px;	/*上、左右、下へのボックスの外側のスペース*/
+}
+
+/*ボックス内のp(段落)タグ設定*/
+#main .list p {
+	padding: 0px;
+	color: #666;		/*文字色*/
+	font-size: 12px;	/*文字サイズ*/
+}
+/*ボックス内のh4(見出し)タグ設定*/
+#main .list h4 {
+	margin-top: 10px;	/*上に空ける余白*/
+}
+
+/*menu.html内のページ内メニュー
+---------------------------------------------------------------------------*/
+/*メニューブロック全体への設定*/
+ul.navmenu {
+	padding-bottom: 30px;
+	text-align: left;	/*メニューテキストをセンタリング*/
+}
+/*メニュー１個あたりの設定*/
+ul.navmenu li {
+
+	margin: 5px;
+}
+/*「→」のマーク*/
+ul.navmenu li a::before {
+	display: inline-block;line-height: 1;
+	content: "→";	/*表示させる文字。変更しても構いませんが機種依存文字は化けるので使わないように。*/
+	background: #90805a;	/*背景色*/
+	color: #fff;	/*文字色*/
+	padding: 2px;	/*中の余白*/
+	border-radius: 50%;	/*角丸のサイズ*/
+	margin-right: 5px;	/*マークの右側に空けるスペース*/
+}
+ul.navmenu li a:hover::before {
+	background: #5a5038;	/*マウスオン時の「→」の背景色*/
+}
+
+/*フッターメニュー
+---------------------------------------------------------------------------*/
+#footermenu	{
+	clear: both;
+	padding-top: 30px;
+	font-size: 12px;
+	text-align: center;
+	margin-top: 50px;
+}
+#footermenu li {
+	display: inline;
+	padding: 0px 5px;
+}
+
+#footermenu-a{
+	clear: both;
+	padding-top: 30px;
+	font-size: 12px;
+	text-align: center;
+	margin-top: -50px;
+}
+
+#footermenu-a li {
+	display: inline;
+	padding: 0px 5px;
+}
+
+/*フッター設定
+---------------------------------------------------------------------------*/
+footer {
+	text-align: center;
+	padding-top: 15px;
+	background-color: #533f32;	/*背景色（古いブラウザ用）*/
+
+	width: 100%;
+		
+		padding-bottom: 50px;
+		box-sizing: border-box;
+		position: absolute;
+		
+		
+		}
+footer .pr {display: block;font-size: 80%;}
+footer a {text-decoration: none;}
+
+/*トップページ内「更新情報・お知らせ」ブロック
+---------------------------------------------------------------------------*/
+/*ブロック全体の設定*/
+#new dl {
+	padding: 0px 20px;
+	margin-bottom: 20px;
+}
+/*日付設定*/
+#new dt {
+	float: left;
+	width: 9em;		/*幅*/
+	letter-spacing: 0.1em;
+}
+/*記事設定*/
+#new dd {
+	padding-left: 9em;
+	border-bottom: 1px solid #efefef;	/*下線の幅、線種、色*/
+}
+
+
+/*テーブル１
+---------------------------------------------------------------------------*/
+/*ta1設定*/
+.ta1 {
+	width: 100%;
+	margin: 0 auto 20px;
+}
+.ta1, .ta1 td, .ta1 th {
+	border: 1px solid #FFF;	/*テーブルの枠線の幅、線種、色*/
+	padding: 10px 15px;	/*ボックス内の余白*/
+	word-break: break-all;
+}
+/*テーブル１行目に入った見出し部分*/
+.ta1 th.tamidashi {
+	width: auto;
+	text-align: left;
+	background: #fff;	/*背景色。*/
+}
+/*テーブル内の左側の見出し部分*/
+.ta1 th {
+	background: rgba(255,255,255,0.1);	/*背景色。左３つの数値はRGBカラーでの色指定。一番右は透明度（0.1＝10％）の指定。*/
+	width: 200px;	/*幅*/
+	text-align: center;
+}
+/*左側ボックスに画像を入れた場合の設定*/
+.ta1 th img {
+	width: 100%;
+}
+
+/*submitボタンの設定
+---------------------------------------------------------------------------*/
+input[type="submit"],
+input[type="button"],
+input[type="reset"] {
+	padding: 10px 30px;	/*ボタン内の余白*/
+	margin-bottom: 20px;
+	border: none;
+	border-radius: 30px;	/*角丸のサイズ*/
+	background: linear-gradient(#fff, #eee);	/*グラデーション*/
+	font-size: 16px;	/*文字サイズ*/
+	border: 1px solid #ccc;
+}
+/*マウスオン時の設定*/
+input[type="submit"]:hover,
+input[type="button"]:hover,
+input[type="reset"]:hover{
+	background: #fff;	/*背景色*/
+}
+
+/*ページの上部に戻る「↑」ボタン
+---------------------------------------------------------------------------*/
+@keyframes scroll {
+0% {opacity: 0;}
+100% {opacity: 1;}
+}
+/*通常時のボタンは非表示*/
+body .nav-fix-pos-pagetop a {
+	display: none;
+}
+/*fixmenu_pagetop.jsで設定している設定値になったら出現するボタンスタイル*/
+body.is-fixed-pagetop .nav-fix-pos-pagetop a {
+	display: block;text-decoration: none;text-align: center;
+	width: 50px;	/*ボタンの幅*/
+	line-height: 50px;	/*ボタンの高さ*/
+	z-index: 100;
+	position: fixed;
+	bottom: 20px;	/*ウィンドウの下から20pxの場所に配置*/
+	right: 1%;		/*ウィンドウの右から1%の場所に配置*/
+	background: rgba(0,0,0,0.6);	/*背景色。0,0,0は黒の事で0.6は60%色がついた状態。*/
+	color: #fff;	/*文字色*/
+	border-radius: 50%;	/*角丸指定。50%にすると円形になる。四角形がいいならこの１行削除。*/
+	animation-name: scroll;	/*上のアニメーションで指定しているkeyframesの名前（scroll）*/
+	animation-duration: 1S;	/*アニメーションの実行時間*/
+	animation-fill-mode: forwards;	/*アニメーションの完了後、最後のキーフレームを維持する*/
+}
+/*マウスオン時の背景色*/
+body.is-fixed-pagetop .nav-fix-pos-pagetop a:hover {
+	background: #999;
+}
+
+/*menuページで使っている各メニューブロック間の「PAGE TOP」設定
+---------------------------------------------------------------------------*/
+.pagetop {
+	clear: both;
+	text-align: right;
+}
+.pagetop a {
+	background: rgba(255,255,255,0.7);	/*背景色。左３つの数値はRGBカラーでの色指定。一番右は透明度（0.7＝70％）の指定。*/
+	color: #333;	/*文字色*/
+	text-decoration: none;
+	text-align: center;
+	width: 14em;		/*ボックスの幅*/
+	font-size: 10px;	/*文字サイズ*/
+	letter-spacing: 0.1em;	/*文字間隔。少し広げる設定。*/
+	display: inline-block;
+	border-radius: 10px;	/*角丸のサイズ*/
+}
+.pagetop a:hover {
+	background: #fff;	/*背景色*/
+}
+
+/*inviewのスタイル
+---------------------------------------------------------------------------*/
+/*共通設定（待機中）*/
+.up, .left, .right, .transform1, .transform2 {
+	opacity: 0;		/*透明度（透明の状態）*/
+}
+/*共通設定（要素が見えたら実行するアクション）*/
+.upstyle, .leftstyle, .rightstyle, .transform1style, .transform2style {
+	opacity: 1;		/*透明度（色が100%出た状態）*/
+	transition: 0.15s 0.15s;	/*0.5sはアニメーションの実行時間0.5秒。0.5sは0.5秒遅れてスタートする指定。*/
+}
+/*upスタイル。下から上にフェードインしてくるスタイル（待機中）*/
+.up {
+	bottom: -20px;	/*基準値の下50pxの場所からスタート*/
+}
+/*要素が見えたら実行するアクション*/
+.upstyle {
+	bottom: 0px;	/*基準値まで戻す*/
+}
+/*要素が見えたら実行するアクション*/
+.leftstyle {
+	left: 0px;		/*基準値まで戻す*/
+}
+
+
+
+#contents {
+	overflow: hidden;
+	position: relative;z-index:10;
+	padding: 120px 5% 50px;	/*上、左右、下へのボックス内の余白*/
+}
+/*トップページのコンテンツへの追加設定*/
+#top #contents {
+	padding-top: 0;	/*上の余白をゼロにする*/
+}
+
+/*h2見出し内のspanタグ*/
+#contents h2 span {
+	display: block;
+	font-size: 10px;	/*文字サイズ*/
+	margin-top: -10px;	/*少し上に詰める設定*/
+}
+/*h3見出し*/
+#contents h3 {
+	font-size: 24px;	/*文字サイズ*/
+	margin-bottom: 20px;	/*下に空ける余白*/
+	letter-spacing: 0.1em;	/*文字間隔を広くとる設定*/
+}
+/*段落タグ*/
+#contents p {
+	margin-bottom: 20px;	/*下に空ける余白*/
+}
+/*段落タグにh3見出しが続いた場合、段落タグにh2見出しが続いた場合の設定*/
+#contents p + h3,#contents p + h2 {
+	margin-top: 50px;	/*見出しの上に空ける余白*/
+}
+/*段落タグが続いた場合の設定*/
+#contents p + p {
+	margin-top: -5px;	/*続いた段落タグを少し上に詰める設定*/
+}
+
+.btnmenu{
+	display: flex;
+	margin: 0 auto;
+	text-decoration: none;
+}
+
+input[name="item"]{
+width: 80%;
+height: 30px;
+}
+
+
+
+/*menu_bg（メニューページの小見出し含めた各メニューブロック）
+---------------------------------------------------------------------------*/
+#contents .menu_bg {
+	overflow: hidden;
+	background: #fff;	/*背景色*/
+	padding: 3%;		/*ボックス内の余白*/
+	margin-bottom: 20px;	/*ボックスの下に空けるスペース*/
+	border: 5px solid #eee;	/*枠線の幅、線種、色*/
+}
+
+/*box2（メニューページで使用）
+---------------------------------------------------------------------------*/
+/*各ボックスの設定*/
+#contents .box2 {
+	padding: 3%;	/*ボックス内の余白*/
+}
+/*ボックス内のh3タグ*/
+#contents .box2 h3 {
+	margin-bottom: 0;
+	font-size: 16px;	/*文字サイズ*/
+	font-weight: bold;	/*太字にする*/
+	color: #333;	/*文字色*/
+}
+/*ボックス内のh3タグの１文字目*/
+#contents .box2 h3::before {
+	content: "◇ ";	/*このテキストを冒頭に表示させる。変更してもらって構いませんが機種依存文字は化けるので使わないように。*/
+	background: #fff;	/*背景色*/
+}
+/*ボックス内のh3タグ内のspanタグ*/
+#contents .box2 h3 span {
+	background: #fff;		/*背景色*/
+	padding-right: 30px;	/*右側に空ける余白*/
+}
+/*ボックス内のh3タグ内のprice*/
+#contents .box2 h3 .price {
+	float: right;	/*右に回り込み*/
+	padding-right: 0;	/*上で設定したspanタグの右の余白をリセット*/
+	padding-left: 30px;	/*左側に空ける余白*/
+	font-weight: normal;	/*太字から標準に戻す*/
+}
+/*ボックス内の段落タグ*/
+#contents .box2 p {
+	margin: 0;
+	margin-left: 24px;	/*左に空けるスペース*/
+	font-size: 12px;	/*文字サイズ*/
+}
+/*ボックス内のfigure画像*/
+#contents .box2 figure {
+	width: 100%;	/*幅*/
+}
+
+/*トップページのNEWアイコン
+---------------------------------------------------------------------------*/
+.newicon {
+	background: #F00;	/*背景色*/
+	color: #FFF;		/*文字色*/
+	font-size: 70%;		/*文字サイズ*/
+	line-height: 1.5;
+	padding: 2px 5px;
+	border-radius: 2px;
+	margin: 0px 5px;
+	vertical-align: text-top;
+}
+
+
+/*その他
+---------------------------------------------------------------------------*/
+.look {background: rgba(144,128,90,0.5);color: #FFF;}
+.mb15,.mb1em {margin-bottom: 15px !important;}
+.mb20 {margin-bottom: 20px !important;}
+.clear {clear: both;}
+ul.disc {padding: 0em 25px 1em;list-style: disc;}
+.color1, .color1 a {color: #486a00;}
+.pr {font-size: 10px;}
+.wl {width: 96%;}
+.ws {width: 50%;}
+.c {text-align: center;}
+.r {text-align: right;}
+.l {text-align: left;}
+img.fl {margin: 0px 10px 10px 0px;float: left;}
+img.fr {margin: 0px 0px 10px 10px;float: left;}
+.textr{
+	text-align: left;
+	padding-bottom: 30px;
+}
+
+		
+		
+			
+			
+
+		
+
+
+
+
+	/*画面幅520px以下の設定
+	------------------------------------------------------------------------------------------------------------------------------------------------------*/
+	@media screen and (max-width:767px){
+	
+	/*全体の設定
+	---------------------------------------------------------------------------*/
+	body {
+		font-size: 12px;	/*文字サイズ*/
+		line-height: 1.5;	/*行間*/
+	}
+	
+	/*ヘッダー（ロゴが入った最上段のブロック）
+	---------------------------------------------------------------------------*/
+	/*ヘッダーブロック*/
+	header {
+		text-align: left;	/*中身を左寄せ*/
+	}
+	
+	/*メインメニュー
+	---------------------------------------------------------------------------*/
+	/*アニメーションのフレーム設定。全100コマアニメーションだと思って下さい。透明度(opacity)0%から透明度100%にする指定。*/
+	@keyframes menu1 {
+	0% {opacity: 0;}
+	100% {opacity: 1;}
+	}
+	/*スマホ用メニューブロック*/
+	#menubar-s {
+		display: block;overflow: hidden;
+		position: absolute;
+		top: 110px;	/*上から110pxの場所に配置*/
+		left: 0px;
+		border-top: 1px solid #fff;		/*上の線の幅、線種、色*/
+		width: 100%;
+		z-index: 10;
+		animation-name: menu1;		/*上のkeyframesの名前*/
+		animation-duration: 0.5S;	/*アニメーションの実行時間。0.5秒。*/
+		animation-fill-mode: both;	/*アニメーションの完了後、最後のキーフレームを維持する*/
+		z-index: 100;
+	}
+	/*メニュー１個あたりの設定*/
+	#menubar-s li a {
+		display: block;text-decoration: none;
+		padding: 15px 10px 15px 20px;	/*上、右、下、左へのメニュー内の余白*/
+		border-bottom: 1px solid #fff;	/*下の線の幅、線種、色*/
+		background: rgba(0,0,0,0.8);	/*背景色*/
+		color: #fff;	/*文字色*/
+		font-size: 20px;
+		z-index: 100;
+
+	}
+	/*英語表記（飾り文字）*/
+	#menubar-s li a span {
+		display: block;
+		font-size: 12px;	/*文字サイズ*/
+		z-index: 100;
+	}
+	/*PC用メニューを非表示にする*/
+	#menubar {
+		display: none;
+	}
+	
+	/*３本バーアイコン設定
+	---------------------------------------------------------------------------*/
+	/*３本バーブロック*/
+	#menubar_hdr {
+		display: block;
+		position: absolute;
+		top: 50px;	/*上から50pxの場所に配置*/
+		right: 3%;	/*右から3%の場所に配置*/
+		border: 1px solid #000;	/*枠線の幅、線種、色*/
+		z-index: 20;
+	}
+	/*アイコン共通設定*/
+	#menubar_hdr.close,
+	#menubar_hdr.open {
+		width: 50px;	/*幅*/
+		height: 50px;	/*高さ*/
+	}
+	/*三本バーアイコン*/
+	#menubar_hdr.close {
+		background: #fff url(../images/icon_menu.png) no-repeat center top/50px;
+	}
+	/*閉じるアイコン*/
+	#menubar_hdr.open {
+		background: #fff url(../images/icon_menu.png) no-repeat center bottom/50px;
+	}
+	
+	/*メインコンテンツ
+	---------------------------------------------------------------------------*/
+	#main h2 {
+		padding: 15px 10px 15px 50px;	/*上、右、下、左へのボックス内の余白*/
+		z-index: 100;
+
+	}
+	#main h3 {
+		padding-left: 10px;	/*左側のボックス内の余白*/
+		z-index: 100;
+
+	}
+	/*段落タグ設定*/
+	#main p {
+		padding: 0px 10px 20px;	/*上、左右、下への余白*/
+		z-index: 100;
+
+	}
+	
+	/*テーブル（ta1）
+	---------------------------------------------------------------------------*/
+	/*ta1設定*/
+	.ta1, .ta1 td, .ta1 th {
+		padding: 5px;	/*ボックス内の余白*/
+	}
+	/*ta1の左側ボックス*/
+	.ta1 th {
+		width: 100px;
+	}
+	
+	/*その他
+	---------------------------------------------------------------------------*/
+	.ws,.wl {width: 94%;}
+	
+	}
+	
